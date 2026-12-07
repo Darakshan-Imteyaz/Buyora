@@ -1,0 +1,138 @@
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 70px 20px;
+  background: linear-gradient(120deg, #ffe3ea 0%, #ffd2bc 100%);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.banner-small {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #ff3f6c;
+}
+
+.banner h1 {
+  font-size: 52px;
+  font-weight: 800;
+}
+
+.banner p {
+  font-size: 18px;
+  color: #535766;
+}
+
+.banner .banner-small {
+  font-size: 14px;
+  color: #ff3f6c;
+}
+
+.banner-btn {
+  margin-top: 10px;
+  padding: 14px 40px;
+}
+
+.offer-strip {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px dashed #ff3f6c;
+  background-color: #fff5f7;
+  font-size: 15px;
+  font-weight: 600;
+  color: #535766;
+}
+
+.section-title {
+  margin: 50px 0 25px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: #3e4152;
+  text-transform: uppercase;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.cat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 30px 15px;
+  border-radius: 4px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.cat-card:hover {
+  transform: translateY(-4px);
+}
+
+.cat-card:nth-child(1) {
+  background-color: #e0f0ff;
+}
+
+.cat-card:nth-child(2) {
+  background-color: #fde8d7;
+}
+
+.cat-card:nth-child(3) {
+  background-color: #e8f5e9;
+}
+
+.cat-card:nth-child(4) {
+  background-color: #fce4ec;
+}
+
+.cat-icon {
+  font-size: 48px;
+}
+
+.cat-name {
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.cat-shop {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ff3f6c;
+}
+
+@media (max-width: 768px) {
+  .banner {
+    padding: 45px 15px;
+  }
+
+  .banner h1 {
+    font-size: 32px;
+  }
+
+  .offer-strip {
+    gap: 15px;
+  }
+
+  .section-title {
+    font-size: 20px;
+    letter-spacing: 2px;
+  }
+
+  .cat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
